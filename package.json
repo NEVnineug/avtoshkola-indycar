@@ -1,0 +1,26 @@
+{
+  "name": "avtoshkola-indycar",
+  "version": "1.0.0",
+  "description": "Автошкола Indycar — статичний сайт (редизайн). Генератор: node src/build.mjs → docs/",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "python3 -m http.server 8080 --directory docs",
+    "qa": "node tools/qa.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NEVnineug/avtoshkola-indycar.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NEVnineug/avtoshkola-indycar/issues"
+  },
+  "homepage": "https://github.com/NEVnineug/avtoshkola-indycar#readme",
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/rubik": "^5.3.1"
+  },
+  "private": true
+}

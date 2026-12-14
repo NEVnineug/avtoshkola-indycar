@@ -1,0 +1,326 @@
+[
+ {
+  "name": "Юрій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/02/Чистюхін-Юрій-650x650.png",
+  "photo": "assets/img/instructors/i00.webp"
+ },
+ {
+  "name": "Денис",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/03/Голяницький-Денис-650x650.png",
+  "photo": "assets/img/instructors/i01.webp"
+ },
+ {
+  "name": "Олексій",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Тесленко-Олексій-650x650.png",
+  "photo": "assets/img/instructors/i02.webp"
+ },
+ {
+  "name": "Олексій",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/04/3-650x650.jpg",
+  "photo": "assets/img/instructors/i03.webp"
+ },
+ {
+  "name": "Володимир",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/04/2-650x650.jpg",
+  "photo": "assets/img/instructors/i04.webp"
+ },
+ {
+  "name": "Андрій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2025/06/Школьний-Андрій.png",
+  "photo": "assets/img/instructors/i05.webp"
+ },
+ {
+  "name": "Юрій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/photo_2026-08-08_11-27-48-650x650.jpg",
+  "photo": "assets/img/instructors/i06.webp"
+ },
+ {
+  "name": "Андрій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Лютіков-Андрій-650x650.png",
+  "photo": "assets/img/instructors/i07.webp"
+ },
+ {
+  "name": "Олег",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/08/Ковальчук-Олег-650x650.png",
+  "photo": "assets/img/instructors/i08.webp"
+ },
+ {
+  "name": "Руслана",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Осмолова-Руслана-650x650.png",
+  "photo": "assets/img/instructors/i09.webp"
+ },
+ {
+  "name": "Олег",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/04/5-650x650.jpg",
+  "photo": "assets/img/instructors/i10.webp"
+ },
+ {
+  "name": "Дмитро",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Муха-Дмитро-650x650.png",
+  "photo": "assets/img/instructors/i11.webp"
+ },
+ {
+  "name": "Геннадій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/11/Уткін-650x650.png",
+  "photo": "assets/img/instructors/i12.webp"
+ },
+ {
+  "name": "Вікторія",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2025/06/Савосіна-Вікторія.png",
+  "photo": "assets/img/instructors/i13.webp"
+ },
+ {
+  "name": "Богдан",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2025/05/Шипачов-Богдан.png",
+  "photo": "assets/img/instructors/i14.webp"
+ },
+ {
+  "name": "Сергій",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/03/10-650x650.jpg",
+  "photo": "assets/img/instructors/i15.webp"
+ },
+ {
+  "name": "Олександра",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Борматова-Олександа-1-650x643.jpg",
+  "photo": "assets/img/instructors/i16.webp"
+ },
+ {
+  "name": "Марина",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2025/03/Дорошенко-Марина-650x650.png",
+  "photo": "assets/img/instructors/i17.webp"
+ },
+ {
+  "name": "Катерина",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Вовк-Катерина-650x650.png",
+  "photo": "assets/img/instructors/i18.webp"
+ },
+ {
+  "name": "Артем",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/06/Крещенко-Артем-1024x1024-1-650x650.png",
+  "photo": "assets/img/instructors/i19.webp"
+ },
+ {
+  "name": "Олександр",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/11/Герасимчук-Олександр-650x650.png",
+  "photo": "assets/img/instructors/i20.webp"
+ },
+ {
+  "name": "Валерій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Сидорін-Валерій-650x650.png",
+  "photo": "assets/img/instructors/i21.webp"
+ },
+ {
+  "name": "Володимир",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/02/Глінський-Володимир-650x650.png",
+  "photo": "assets/img/instructors/i22.webp"
+ },
+ {
+  "name": "Роман",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/06/2-650x650.png",
+  "photo": "assets/img/instructors/i23.webp"
+ },
+ {
+  "name": "Оксана",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/12/Бруслик-Оксана-650x650.png",
+  "photo": "assets/img/instructors/i24.webp"
+ },
+ {
+  "name": "Геннадій",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/11/Ситніков-Геннадій-650x650.png",
+  "photo": "assets/img/instructors/i25.webp"
+ },
+ {
+  "name": "Руслан",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/04/1-650x650.jpg",
+  "photo": "assets/img/instructors/i26.webp"
+ },
+ {
+  "name": "Олександр",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/11/Білевич-Олександр--650x650.png",
+  "photo": "assets/img/instructors/i27.webp"
+ },
+ {
+  "name": "Олександр",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/02/Роженко-Олександр-650x650.png",
+  "photo": "assets/img/instructors/i28.webp"
+ },
+ {
+  "name": "Євген",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/02/Удовіченко-Євген-650x650.png",
+  "photo": "assets/img/instructors/i29.webp"
+ },
+ {
+  "name": "Іван",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Свинаренко-Іван-650x650.png",
+  "photo": "assets/img/instructors/i30.webp"
+ },
+ {
+  "name": "Дарія",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Погребняк-Дарія-650x650.png",
+  "photo": "assets/img/instructors/i31.webp"
+ },
+ {
+  "name": "Наталія",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/12/Бандура-Наталія-650x650.png",
+  "photo": "assets/img/instructors/i32.webp"
+ },
+ {
+  "name": "Ігор",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/06/3-650x650.png",
+  "photo": "assets/img/instructors/i33.webp"
+ },
+ {
+  "name": "Олександр",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2025/04/Дидяк-Олександр-650x650.png",
+  "photo": "assets/img/instructors/i34.webp"
+ },
+ {
+  "name": "Дмитро",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Орлов-Дмитро-650x650.png",
+  "photo": "assets/img/instructors/i35.webp"
+ },
+ {
+  "name": "Руслан",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/02/Жук-Руслан-650x650.png",
+  "photo": "assets/img/instructors/i36.webp"
+ },
+ {
+  "name": "Ірина",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Лисюк-Ірина-650x650.png",
+  "photo": "assets/img/instructors/i37.webp"
+ },
+ {
+  "name": "Олександр",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/11/Петренко-О-650x650.png",
+  "photo": "assets/img/instructors/i38.webp"
+ },
+ {
+  "name": "Віталій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/08/Дорошенко-Віталій-650x650.png",
+  "photo": "assets/img/instructors/i39.webp"
+ },
+ {
+  "name": "Владислав",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/03/Лінник-Владислав-650x650.png",
+  "photo": "assets/img/instructors/i40.webp"
+ },
+ {
+  "name": "Богдана",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Пархоменко-Богдана-650x650.png",
+  "photo": "assets/img/instructors/i41.webp"
+ },
+ {
+  "name": "Віталій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2025/05/Кондауров-Віталій.png",
+  "photo": "assets/img/instructors/i42.webp"
+ },
+ {
+  "name": "Сергій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/03/Лінський-Сергій-650x650.png",
+  "photo": "assets/img/instructors/i43.webp"
+ },
+ {
+  "name": "Юрій",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/06/Бевзенко-Юрій-650x650.png",
+  "photo": "assets/img/instructors/i44.webp"
+ },
+ {
+  "name": "Денис",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Черкашин-Денис-650x650.png",
+  "photo": "assets/img/instructors/i45.webp"
+ },
+ {
+  "name": "Владислав",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/06/Петрина-Владислав-650x650.png",
+  "photo": "assets/img/instructors/i46.webp"
+ },
+ {
+  "name": "Валерій",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Погрібний-Валерій-650x650.png",
+  "photo": "assets/img/instructors/i47.webp"
+ },
+ {
+  "name": "Олександра",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Косогіна-Олександра-650x650.png",
+  "photo": "assets/img/instructors/i48.webp"
+ },
+ {
+  "name": "Юрій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/03/Юрій-650x650.jpg",
+  "photo": "assets/img/instructors/i49.webp"
+ },
+ {
+  "name": "Олена",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Душинська-Олена-650x650.png",
+  "photo": "assets/img/instructors/i50.webp"
+ },
+ {
+  "name": "Дмитро",
+  "gear": "автомат",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2026/08/Галушка-Дмитро-650x650.png",
+  "photo": "assets/img/instructors/i51.webp"
+ },
+ {
+  "name": "Юрій",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/12/Себро-Юрій-650x650.png",
+  "photo": "assets/img/instructors/i52.webp"
+ },
+ {
+  "name": "Павло",
+  "gear": "механіка",
+  "img": "https://avtoshkola-indycar.com.ua/wp-content/uploads/2024/02/Бевзенко-Павло-650x650.png",
+  "photo": "assets/img/instructors/i53.webp"
+ }
+]

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avtoshkola-indycar.com.ua/sitemap.xml
